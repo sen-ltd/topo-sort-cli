@@ -1,0 +1,10 @@
+# A small build dependency graph.
+# "A: B C" means A depends on B and C (B, C must come first).
+
+deploy: build test
+build: compile
+test: compile
+compile: fetch-deps
+fetch-deps:
+docs: compile
+release: deploy docs

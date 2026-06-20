@@ -1,0 +1,5 @@
+# A graph with a cycle: auth → db → cache → auth
+auth: db
+db: cache
+cache: auth
+api: auth
