@@ -117,3 +117,10 @@ acyclic tails.
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/5a81e07cab58560e2b51
+- 📝 dev.to: https://dev.to/sendotltd/a-topological-sort-cli-in-python-kahns-algorithm-and-a-dfs-that-names-the-cycle-3f1d
+<!-- /sen-publish:links -->
